@@ -1,18 +1,18 @@
 {
   "solution": {
     "tree-sitter-glimmer": {
-      "impact": "minor",
-      "oldVersion": "1.5.0",
-      "newVersion": "1.6.0",
+      "impact": "patch",
+      "oldVersion": "1.6.0",
+      "newVersion": "1.6.1",
       "tagName": "latest",
       "constraints": [
         {
-          "impact": "minor",
-          "reason": "Appears in changelog section :rocket: Enhancement"
+          "impact": "patch",
+          "reason": "Appears in changelog section :bug: Bug Fix"
         }
       ],
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-01-12)\n\n* tree-sitter-glimmer 1.6.0 (minor)\n\n#### :rocket: Enhancement\n* `tree-sitter-glimmer`\n  * [#187](https://github.com/ember-tooling/tree-sitter-glimmer/pull/187) Update injections ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### Committers: 1\n- [@NullVoxPopuli](https://github.com/NullVoxPopuli)\n"
+  "description": "## Release (2026-06-26)\n\n* tree-sitter-glimmer 1.6.1 (patch)\n\n#### :bug: Bug Fix\n* `tree-sitter-glimmer`\n  * [#190](https://github.com/ember-tooling/tree-sitter-glimmer/pull/190) Fix fallbacks for bad AI-generated comments ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### Committers: 1\n- [@NullVoxPopuli](https://github.com/NullVoxPopuli)\n"
 }

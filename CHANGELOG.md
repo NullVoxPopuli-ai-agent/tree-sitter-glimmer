@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-06-26)
+
+* tree-sitter-glimmer 1.6.1 (patch)
+
+#### :bug: Bug Fix
+* `tree-sitter-glimmer`
+  * [#190](https://github.com/ember-tooling/tree-sitter-glimmer/pull/190) Fix fallbacks for bad AI-generated comments ([@NullVoxPopuli](https://github.com/NullVoxPopuli))
+
+#### Committers: 1
+- [@NullVoxPopuli](https://github.com/NullVoxPopuli)
+
 ## Release (2026-01-12)
 
 * tree-sitter-glimmer 1.6.0 (minor)
